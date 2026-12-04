@@ -17,14 +17,6 @@ Develop a decorator pattern approach that will implement the given UML diagram:
 
 ![UML class diagram from the assignment handout](UML-Class-Diagram.png)
 
-## Compile and run
-
-Open this folder in a terminal with the JDK on your PATH. No external libraries are required.
-
-```powershell
-javac -d out BankAccount.java BankAccountDecorator.java SavingsAccount.java GSave.java UpSave.java Cimb.java
-java -cp out Cimb
-```
 
 The demo prints the original balance of 10000.0 for each account and the projected balances of 10100.0, 10250.0, and 10400.0 for Savings Account, GSave, and UpSave.
 
