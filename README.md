@@ -1,9 +1,4 @@
-# Lab Assignment 7
-
-CIMB Savings Account Decorator
-
-**Ricky Joe Sanglay**  
-BS Computer Science
+# Lab Assignment 7 - CIMB Savings Account Decorator
 
 ## Problem statement
 
