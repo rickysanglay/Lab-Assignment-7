@@ -1,4 +1,4 @@
-# Lab Assignment 7 Upload your solution file in your GitHub Account
+# Lab Assignment 7
 
 CIMB Savings Account Decorator
 
